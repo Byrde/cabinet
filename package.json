@@ -17,7 +17,7 @@
     "@popperjs/core": "^2.11.8",
     "bootstrap": "^5.3.6",
     "fuse.js": "^7.1.0",
-    "preact": "^10.26.8"
+    "preact": "^10.28.2"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.1",
